@@ -1,4 +1,5 @@
-'classDiagram
+'''mermaid
+classDiagram
     class ManagerFormss {
         -AuthRegForm* curr_auth
         -passwordrecoveryform* recovery_password
@@ -57,4 +58,5 @@
     RegistrationForm --> NetworkClient : Запрос регистрации
     passwordrecoveryform --> NetworkClient : Восстановление пароля
     MainWindow --> NetworkClient : Отправка уравнения
-    MainWindow --> Solution : Отображение результата'
+    MainWindow --> Solution : Отображение результата
+'''
