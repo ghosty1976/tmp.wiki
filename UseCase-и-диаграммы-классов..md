@@ -1,1 +1,12 @@
-![deepseek_mermaid_20250529_9862a4](https://github.com/user-attachments/assets/be94a541-b5dc-4862-a740-137731c5fb84)
+```mermaid
+classDiagram
+    class NetworkClient {
+        -QTcpSocket* socket
+        +authenticate(QString, QString) bool
+        +registerUser(QString, QString, QString) bool
+    }
+    class MainWindow {
+        +sendToServer(QString, double, double, int)
+    }
+    MainWindow --> NetworkClient : Отправка данных
+```
